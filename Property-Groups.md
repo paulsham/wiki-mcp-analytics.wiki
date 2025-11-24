@@ -1,5 +1,3 @@
-# Property Groups
-
 Reusable sets of properties that can be included in multiple events.
 
 ## User Property Groups
