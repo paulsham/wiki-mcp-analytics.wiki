@@ -72,8 +72,6 @@ Specs are automatically synchronized daily at 5 AM UTC. For urgent updates, cont
 
 ## 📝 Best Practices: Naming and Usage
 
-# Analytics Best Practices
-
 ## Events
 
 **Naming:**
