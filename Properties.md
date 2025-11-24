@@ -1,5 +1,3 @@
-# Properties
-
 All property definitions for analytics events. This is the single source of truth - property groups and events reference these by name.
 
 ## User Properties
