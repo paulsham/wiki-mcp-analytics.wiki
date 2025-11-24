@@ -72,7 +72,7 @@ Specs are automatically synchronized daily at 5 AM UTC. For urgent updates, cont
 
 ## 📝 Best Practices: Naming and Usage
 
-## Events
+### Events
 
 **Naming:**
 1. Use `object_action` format with **past tense** verbs (e.g., `button_clicked`, `video_played`)
@@ -84,7 +84,7 @@ Specs are automatically synchronized daily at 5 AM UTC. For urgent updates, cont
 2. Don't create redundant events that could be differentiated by properties. Conditional properties are difficult to QA.
 3. Keep event volume manageable (typically 50-150 core events)
 
-## Event Properties
+### Event Properties
 
 **Naming:**
 1. Use snake_case consistently and include units when relevant (e.g., `video_duration_seconds`)
@@ -96,7 +96,7 @@ Specs are automatically synchronized daily at 5 AM UTC. For urgent updates, cont
 2. Use consistent data types across all events (string, number, boolean)
 3. Avoid null values—omit properties instead
 
-## Property Groups
+### Property Groups
 
 **Naming:**
 1. Use clear, category-based names (e.g., `user_properties`, `device_properties`)
