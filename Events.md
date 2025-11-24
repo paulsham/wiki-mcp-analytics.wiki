@@ -1,5 +1,3 @@
-# Events
-
 Analytics events organized by category.
 
 ## Registration Events
