@@ -33,7 +33,7 @@ Specs are automatically synchronized daily at 5 AM UTC. For urgent updates, cont
 ### Adding a New Property
 1. Go to [Properties](Properties) page
 2. Add a row with: Property Name, Type, Constraints, Description, Usage
-3. For constraints: use `enum: value1|value2|value3` or `regex: pattern` or `-` for none
+3. For constraints: use `enum: value1, value2, value3` or `regex: pattern` or `-` for none
 4. Save the page
 
 ### Creating a Property Group
