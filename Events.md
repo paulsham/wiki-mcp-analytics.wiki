@@ -21,6 +21,9 @@ Analytics events organized by category.
 | Event Name | Event Description | Property Groups | Additional Properties | Notes |
 |------------|-------------------|-----------------|----------------------|-------|
 | project_created | User created a new project | user_context<br>session_context | project_id<br>project_name<br>project_template | Fire after project is successfully created. Track template usage for product decisions. |
+| project_deleted | User deleted an existing project | user_context<br>session_context | project_id<br>project_name<br>project_template | Fire after project deletion is complete. |
 | collaborator_invited | User invited a collaborator to a project | user_context<br>session_context | project_id<br>invitee_email<br>permission_level | Fire when invitation is sent. Track collaboration adoption and permission patterns. |
 | file_uploaded | User uploaded a file to a project | user_context<br>session_context | project_id<br>file_type<br>file_size_bytes | Fire after successful upload. Monitor file type distribution and storage usage. |
 | project_favorited | User favorites a project | user_context<br>session_context | project_id<br>project_name<br>project_template | Fire after project is favorited. |
+
+
